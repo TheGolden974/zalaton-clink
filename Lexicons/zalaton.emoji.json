@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "aliases": {
+    "☀": [
+      "son",
+      "soon"
+    ],
+    "⛰": [
+      "berg",
+      "beerg"
+    ],
+    "✋": [
+      "mano",
+      "manoo"
+    ],
+    "⭐": [
+      "stal",
+      "staal"
+    ],
+    "🌊": [
+      "volni",
+      "volnihi",
+      "mer",
+      "meer"
+    ],
+    "🌙": [
+      "not",
+      "noot"
+    ],
+    "🌧": [
+      "plor",
+      "ploor"
+    ],
+    "🌱": [
+      "plant",
+      "plaant"
+    ],
+    "🌳": [
+      "arb",
+      "aarb"
+    ],
+    "🍎": [
+      "ĭablo",
+      "ĭabloo"
+    ],
+    "🍞": [
+      "heb",
+      "heeb"
+    ],
+    "🍰": [
+      "kuh",
+      "kuuh"
+    ],
+    "🍽": [
+      "manjır"
+    ],
+    "🎮": [
+      "ludır"
+    ],
+    "🐘": [
+      "slon",
+      "sloon"
+    ],
+    "🐦": [
+      "ptit",
+      "ptihit"
+    ],
+    "🐱": [
+      "kat",
+      "kaat"
+    ],
+    "🐶": [
+      "cian",
+      "ciaan"
+    ],
+    "👁": [
+      "og",
+      "oog",
+      "gŭa",
+      "gŭaa"
+    ],
+    "👄": [
+      "lipa",
+      "lipaa"
+    ],
+    "👋": [
+      "salu",
+      "ălo"
+    ],
+    "👑": [
+      "roĭ",
+      "roi"
+    ],
+    "👕": [
+      "dĭvat",
+      "dĭvaat"
+    ],
+    "👦": [
+      "brat",
+      "braat"
+    ],
+    "👧": [
+      "diĕva",
+      "diĕvaa"
+    ],
+    "👨": [
+      "papa",
+      "papaa"
+    ],
+    "👩": [
+      "mama",
+      "mamaa"
+    ],
+    "💡": [
+      "lumi",
+      "lumihi"
+    ],
+    "💧": [
+      "odă",
+      "oda"
+    ],
+    "📖": [
+      "buuk"
+    ],
+    "📷": [
+      "fŏtografiă",
+      "fŏtografia"
+    ],
+    "🔥": [
+      "faĭa",
+      "faĭaa"
+    ],
+    "🗣": [
+      "hod",
+      "hood"
+    ],
+    "😂": [
+      "luustic",
+      "luustihic"
+    ],
+    "😴": [
+      "cpatır"
+    ],
+    "🙏": [
+      "tank"
+    ],
+    "🚗": [
+      "cah",
+      "caah"
+    ],
+    "🛖": [
+      "dom",
+      "doom"
+    ],
+    "🥤": [
+      "pitır"
+    ],
+    "🧍": [
+      "korp",
+      "koorp"
+    ],
+    "🪑": [
+      "ceh",
+      "ceeh"
+    ],
+    "🪟": [
+      "finetŏr",
+      "finetor"
+    ],
+    "🪽": [
+      "lugel",
+      "lugeel"
+    ]
+  },
+  "stopwords": [
+    "bit",
+    "d",
+    "da",
+    "denol",
+    "ega",
+    "et'",
+    "igo",
+    "j",
+    "ke",
+    "keaĭt",
+    "kee",
+    "kŏ",
+    "ne",
+    "nek",
+    "net",
+    "no",
+    "nol",
+    "nă",
+    "nĕ",
+    "nĕdenol",
+    "nĕv",
+    "oh'",
+    "ool",
+    "pfor",
+    "pforĭakk",
+    "pforĭakkraz",
+    "sem",
+    "skuz",
+    "sob",
+    "să",
+    "t",
+    "tempol",
+    "v",
+    "z",
+    "ăb",
+    "ĕ",
+    "ĕk",
+    "ĕtt",
+    "ĭa",
+    "ŏh"
+  ]
+}

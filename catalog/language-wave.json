@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "attribution": [{"name": "Zalaton, langue inventée : mots et phrases originaux"}],
+  "packs": [{"code": "zalaton", "status": "complete", "sources": ["source/zalaton.txt", "source/zalaton.sentences.txt"]}],
+  "imes": []
+}
