@@ -2,7 +2,8 @@ ge kat
 ru diĕva
 f'ha papa
 ru ĭablo
-ge kată
+ge kaată
+ge kaat
 aım papa
 aıt papa
 aır ĭablo
@@ -18,7 +19,7 @@ cpatım v da
 cpatım da
 cpatım naŭ
 ĕtt : papa, mama, ĭablo
-kat manjır, cpatır
+kaat manjır, cpatır
 papa manjır, mama cpatır
 ĭablo, manjır
 papa, manjıv ke
@@ -33,10 +34,10 @@ papa ĕtt : manjır, cpatır
 papa et' mama
 papa manjıpa et' cpatıpa
 manjır et' cpatır
-ŏh : papa, mama, kat
-ŏh hoodıt : kat, cian
+ŏh : papa, mama, kaat
+ŏh hoodıt : kaat, cian
 papa oh' mama
-hoodıt kat oh' cian
+hoodıt kaat oh' cian
 ŏh hoodıv : kat, cian
 hoodıv kat oh' cian
 falır ĭablo
@@ -48,7 +49,7 @@ cpatıv v da ?
 papa vıl ke
 z manjım
 t manjım
-kată nĕ manjır
+kaată nĕ manjır
 mnog manjım
 mama toje cpatır
 z naŭ manjım
@@ -78,13 +79,13 @@ zvıv ke
 cpatıv ketemp
 manjıv keaĭt
 cpatıv pfor ke
-kekat cpatıl
-aıv kenum kat
+kekaat cpatıl
+aıv kenum kaat
 manjıv keeĕk
 v ke
 gŭaım ke manjıt
 gŭaım v ke cpatıt
-kată ke manjır cpatır
+kaată kee manjır cpatır
 papa kee manjır cpatır
 ĭabloŏ ke papa manjır falır
 sob papa manjır : ludım
@@ -98,15 +99,15 @@ v da cpatıt
 papaır manjır
 manjır, papa
 v park
-kat v doomsu
+kaat v doomsu
 nĕvım park
 papa ĕk mama
 vım park
 manjım mamaĕk
 manjım mamapfor
-cpatım katănek
+cpatım kaatănek
 manjım pfor papa et' mama
-manjım ĕk kată ke cpatır
+manjım ĕk kaată kee cpatır
 t parkım
 t vım park
 z parkım
@@ -119,12 +120,11 @@ zım manjır
 z tım park
 z tvım park
 Papa manjır, mama cpatır.
-papa manjır mamaĕk et' mama ludır katăĕk
 papa manjır ĭablo et' mama cpatır
 papa manjır, cpatım
 manjım, cpatıt
 papa manjır et' cpatır
-papa et' mama manjıri, kată cpatır
+papa et' mama manjıri, kaată cpatır
 papa manjır, mama cpatır, ludım
 papa nĕ manjır, mama cpatır
 papa z manjır, mama t cpatır
@@ -133,18 +133,18 @@ manjım aım bratŏĕk
 manjım ĕkkıt
 papa ĕk mama et' manjım
 aıt papa, manjıpa mamaĕk
-papa manjır mamaĕk : ludım katăĕk
-manjım nehokatettŏĕk
+papa manjır mamaĕk : ludım kaatăĕk
+manjım nehokaatettŏĕk
 manjım ĭablo papaĕk v doomă
 hoodmanjım papaĕk
 manjı papaĕk !
 papa manjırĭakk mamaĕk
-kată ke manjır papaĕk cpatır
+kaată kee manjır papaĕk cpatır
 papa manjır oh' mama cpatır
 papa manjıl keeĕk
-manjım ĕk ĕtt : papa, mama, kată
+manjım ĕk ĕtt : papa, mama, kaată
 papa manjır. mama cpatır.
-papa manjır et' mama et' kată cpatıri
+papa manjır et' mama et' kaată cpatıri
 manjım, papa et' mama cpatıri
 gŭaım papa et' mama
 manjır : mama, papa
@@ -155,18 +155,18 @@ pitır : aım bratŏ, aım diĕvaă
 hoodgŭaım jıt
 cpatım nekkıt
 vım parkŏ
-kată v doomsu
+kaată v doomsu
 ciană nĕ v cahă
 nekkıv jım
-buukă v katku
+buukă v kaatku
 papa z v doomă
 cpatır v aır domă
-katten ludıri v arbcır
-aım katten, cpatıten
+kaatten ludıri v arbcır
+aım kaatten, cpatıten
 papa et' mama v parkŏ
 manjım papaĕk
 vımi merfar
-kată pitır odă v cehsuu
+kaată pitır odă v cehsuu
 cpatıv v ke
 cpatıt v ke ?
 cpatıt v ke
@@ -176,7 +176,7 @@ vım da
 papa vıl da
 papa ĕkkıl mama
 manjıv. cpatım.
-kată ke manjır cpatıl
+kaată kee manjır cpatıl
 aıt papa, manjıl
 papa cpatır : manjıv ke
 ĭabloŏ falıl
@@ -187,7 +187,7 @@ v parkŏ, cpatım
 ĭablo, manjıv
 v ke, cpatıv
 papaĕk, manjım
-aım kată, gŭaım
+aım kaată, gŭaım
 nĕ ĭabloır ke manjım
 pitıv ke
 vıv ke
@@ -198,8 +198,8 @@ z tım papa
 papa tır roĭ
 papa z ĕk mama
 papa nĕ ĕk mama
-gŭahoodım kată
-gŭaım kată
+gŭahoodım kaată
+gŭaım kaată
 thoovıv ke
 ke cpatıl
 papa tvıl ke
@@ -209,8 +209,8 @@ papa nĕ cpatıl pfor ke
 cpatıv kenek
 răbotıv keepfor
 cpatıv v kesu
-kekatten cpatıli
-gŭaıv kekat
+kekaatten cpatıli
+gŭaıv kekaat
 papa gŭaıl kedoom
 papa keeıl
 kee falıl
@@ -224,10 +224,10 @@ papa cpatıl
 manjıv ke papaĕk
 buukă d kee
 aıt papa, gŭaıl kedoom
-kekatett cpatıl
-gŭaıv kenehokat
-aıt kată, keıl
-katten keıli
+kekaatett cpatıl
+gŭaıv kenehokaat
+aıt kaată, keıl
+kaatten keıli
 t manjıv v ke
 kee gŭaıl jıt
 z cpatıv v ke
@@ -236,15 +236,15 @@ aım diĕvaă, nĕ cpatıvaă
 diĕvaeĭ ludıri v doomă
 ciană pitır od
 gŭaıv son
-z gŭaım kat
+z gŭaım kaat
 t manjımi ĭablo
 manjım nekkıt
-kată d papa cpatır
+kaată d papa cpatır
 kongŭaım notă
 nĕ hoodmanjır
 manjı aıt ĭabloŏ !
 nĕ ludı cianăĕk !
-aım katten : cpatıten, ludıten, manjıten
+aım kaatten : cpatıten, ludıten, manjıten
 manjım ne papa cpatır
 doomă belır
 gŭaıt jım
@@ -275,28 +275,29 @@ gŭaır jıtti : papa, mama
 manjı jır !
 gŭahoodı jıri !
 jım, papa gŭaır
-ŏh hoodıt : kat, cian, ĭablo
-ŏh hoodıv : kat, cian, ĭablo
+hoodıv kaat oh' cian
+ŏh hoodıt : kaat, cian, ĭablo
+ŏh hoodıv : kaat, cian, ĭablo
 ŏh manjır : papa, mama
-ŏh manjır ĭablo : papa, mama, kat
+ŏh manjır ĭablo : papa, mama, kaat
 papa manjır oh' cpatır
-kat manjır oh' cpatır
+kaat manjır oh' cpatır
 hoodmanjım oh' hoodcpatım
-ŏh nĕ hoodım : kat, cian, ĭablo
+ŏh nĕ hoodım : kaat, cian, ĭablo
 manjım oh' cpatım
-papa ŏh hoodır : kat, cian, ĭablo
+papa ŏh hoodır : kaat, cian, ĭablo
 manjım ĕk papa oh' mama
-manjım ĕk kată d papa
+manjım ĕk kaată d papa
 manjım aım bratŏpfor
 manjıv keepfor
 manjıv pfor ke
 manjım pfor cpatır
-papa manjır mamapfor et' mama ludır katăĕk
+papa manjır mamapfor et' mama ludır kaatăĕk
 papa manjır mamaĕk et' cpatım
 manjım papanek et' mamanek
 mamapfor, manjım
 buukă pfor papa
-manjım nehokatettĕk
+manjım nehokaatettĕk
 gŭahoodım, jım
 gŭahoodır jır
 gŭahoodıt jıt
@@ -308,7 +309,7 @@ papa jıt gŭaır
 papa jır gŭahoodır
 z gŭahoodım jım
 gŭahoodır jır : papa, mama
-katten gŭahoodıri jıri
+kaatten gŭahoodıri jıri
 nĕ gŭahoodır jır
 manjım papasă
 manjın kenek
@@ -322,60 +323,60 @@ hoodımĭakk ĭablo
 papa manjır, cpatır
 papa manjır : ludım, mama cpatır
 papa manjır ĭablo, mama pitır od
-katten manjıri, papa cpatır
+kaatten manjıri, papa cpatır
 papa nĕ manjır, mama nĕ cpatır
 aıt papa, manjıpa, mama cpatır
 manjım ĕtt : ĭablo, kuh, heb
-gŭaım papa, kată ke cpatır et' mama
+gŭaım papa, kaată kee cpatır et' mama
 papa : manjır, cpatır, ludır
-cpatır : papa, mama, kată
-gŭaım kată ke cpatır
-katten ke manjıri cpatıri
+cpatır : papa, mama, kaată
+gŭaım kaată kee cpatır
+kaatten kee manjıri cpatıri
 diĕvaă kee ludır belır
 aım bratŏ kee cpatır belır
-nehokată ke cpatır belır
-kată ke gŭaım manjır ĭablo
-gŭaıv kată ke cpatır
+nehokaată kee cpatır belır
+kaată kee gŭaım manjır ĭablo
+gŭaıv kaată kee cpatır
 diĕvaă kee gŭaım cpatır
-kată ke z manjır cpatır
+kaată kee z manjır cpatır
 manjım ĭabloŏ ke hoodıt
 papa, kee cpatıl
 cpatıv keaĭt
-kată ke hoodmanjır cpatır
-kată ke nĕ cpatır manjır
+kaată kee hoodmanjır cpatır
+kaată kee nĕ cpatır manjır
 z belım : ludım
 z falır : cpatım
 z papa manjır : mama cpatır
 z papa nĕ cpatır : ludım
 papa et' mama manjıri : cpatım
-kată manjır ĭablo : mama cpatır
+kaată manjır ĭablo : mama cpatır
 papa z manjır : z ludım
 vım parkŏ : ludım
-papa v doomă : kată cpatır
-z aım kat : ludım katăĕk
+papa v doomă : kaată cpatır
+z aım kaat : ludım kaatăĕk
 z konmanjım : manjım
 manjım : nĕ cpatım
 gŭaım ke cpatır
 ke manjıt falır
 kee manjır cpatır
 gŭaım kee manjır
-kenum kat cpatıli
+kenum kaat cpatıli
 manjıv kenum
-gŭaıv kenum nehokat
-gŭaıv kebelkat
-cpatıv kekatĕk
+gŭaıv kenum nehokaat
+gŭaıv kebelkaat
+cpatıv kekaatĕk
 cpatıv v kedoom
-kenehokatten cpatıli
+kenehokaatten cpatıli
 kebeldiĕva cpatıl
 z tvım parkŏ : ludım
 mama manjır : ludır
-ĕtt : papa, mama, kată manjıri : cpatım
+ĕtt : papa, mama, kaată manjıri : cpatım
 z papa tvır doomă : cpatım
 hoodıt : manjım
 tım manjır : papa cpatır
-z kată v doomă : vım parkŏ
-manjır, kată
-manjıri, katten
+z kaată v doomă : vım parkŏ
+manjır, kaată
+manjıri, kaatten
 cpatır, aım bratŏ
 papaır manjır ĭabloŏ
 papaır z manjır
@@ -384,13 +385,13 @@ nĕ papaır manjır
 papaıl manjır
 keeıl manjır
 papaır manjır mamaĕk
-katır cpatır
-cpatır, katettŏ
+kaatır cpatır
+cpatır, kaatettŏ
 manjıri, papa et' mama
 papaır falır
 mamaır falır
-manjıl, kată
-z manjır ĭabloŏ, kată
+manjıl, kaată
+z manjır ĭabloŏ, kaată
 tvım parkŏ
 nĕ tvım parkŏ
 papa tvır doomă
@@ -408,7 +409,7 @@ z zım manjır
 z tım pitır
 aıt papa, tvıpa parkŏ
 nĕvım parkŏ
-kată nĕv doomă
+kaată nĕv doomă
 zım gŭaır jıt
 zvım doomeĭ
 komım papaĕk
